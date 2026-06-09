@@ -1,0 +1,5 @@
+.env
+*.log
+*.db
+.DS_Store
+ngrok.exe

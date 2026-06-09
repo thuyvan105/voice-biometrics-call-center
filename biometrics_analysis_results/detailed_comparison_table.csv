@@ -1,0 +1,7 @@
+Technology,Accuracy (%),Security Level,Cost Level,Hardware Cost ($),Convenience (1-10),User Acceptance (1-10),Remote Capable,Spoofing Resistance,Processing Speed (s),FAR (%),FRR (%),Call Center Suitability (%),Deployment Complexity
+Voice Biometrics,95.0-98.0,High,Low,50.0,9.0,8.5,Yes,Medium-High,1.2,2.1,2.7,95.8,Simple
+Face Recognition,95.0-99.0,Medium,Medium,300.0,8.5,7.5,Yes,Medium,1.5,1.0,3.0,86.2,Medium
+Fingerprint Recognition,99.0-99.8,High,Medium,200.0,8.0,9.0,No,High,0.8,0.1,1.0,57.5,Medium
+Signature Recognition,85.0-95.0,Medium,Low,150.0,6.0,8.0,No,Low,2.5,5.0,8.0,56.0,Simple
+Palm Vein Recognition,99.0-99.9,High,High,800.0,7.0,7.0,No,Very High,1.8,0.1,1.5,45.5,Complex
+Iris Recognition,99.5-99.9,Very High,High,1000.0,6.0,6.0,No,Very High,2.0,0.01,0.5,42.0,Complex

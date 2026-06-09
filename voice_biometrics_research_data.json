@@ -1,0 +1,92 @@
+{
+  "performance_metrics": {
+    "total_enrollments": 0,
+    "total_authentications": 0,
+    "successful_authentications": 0,
+    "failed_authentications": 0,
+    "false_acceptances": 0,
+    "false_rejections": 0,
+    "processing_times": []
+  },
+  "comparison_data": {
+    "Voice Biometrics": {
+      "accuracy": "95-98%",
+      "security": "High",
+      "cost": "Low",
+      "convenience": "High",
+      "hardware_required": "Microphone only",
+      "remote_capability": "Yes",
+      "user_acceptance": "High",
+      "spoofing_resistance": "Medium-High"
+    },
+    "Fingerprint": {
+      "accuracy": "99%+",
+      "security": "High",
+      "cost": "Medium",
+      "convenience": "High",
+      "hardware_required": "Fingerprint scanner",
+      "remote_capability": "No",
+      "user_acceptance": "High",
+      "spoofing_resistance": "High"
+    },
+    "Face Recognition": {
+      "accuracy": "95-99%",
+      "security": "Medium",
+      "cost": "Medium",
+      "convenience": "High",
+      "hardware_required": "Camera",
+      "remote_capability": "Yes",
+      "user_acceptance": "High",
+      "spoofing_resistance": "Medium"
+    },
+    "Iris Recognition": {
+      "accuracy": "99%+",
+      "security": "Very High",
+      "cost": "High",
+      "convenience": "Low",
+      "hardware_required": "Iris scanner",
+      "remote_capability": "No",
+      "user_acceptance": "Low",
+      "spoofing_resistance": "Very High"
+    }
+  },
+  "configuration": {
+    "audio": {
+      "sample_rate": 16000,
+      "frame_size": 1024,
+      "hop_length": 512,
+      "n_mfcc": 13,
+      "n_fft": 2048,
+      "window": "hamming",
+      "pre_emphasis": 0.97
+    },
+    "features": {
+      "include_delta": true,
+      "include_delta_delta": true,
+      "include_spectral": true,
+      "include_prosodic": true
+    },
+    "authentication": {
+      "threshold_cosine": 0.75,
+      "threshold_gmm": -50.0,
+      "max_attempts": 3,
+      "min_enrollment_samples": 3,
+      "liveness_threshold": 0.8
+    },
+    "security": {
+      "enable_liveness_detection": true,
+      "enable_anti_spoofing": true,
+      "challenge_response": true,
+      "encryption_key": "voice_biometrics_2025"
+    }
+  },
+  "database_stats": {
+    "total_templates": 0,
+    "avg_template_quality": 0,
+    "total_auth_logs": 0,
+    "successful_auths": 0,
+    "avg_success_confidence": 0,
+    "avg_processing_time": 0
+  },
+  "export_timestamp": "2025-07-06T09:26:33.508964"
+}

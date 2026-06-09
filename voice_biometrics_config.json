@@ -1,0 +1,30 @@
+{
+  "audio": {
+    "sample_rate": 16000,
+    "frame_size": 1024,
+    "hop_length": 512,
+    "n_mfcc": 13,
+    "n_fft": 2048,
+    "window": "hamming",
+    "pre_emphasis": 0.97
+  },
+  "features": {
+    "include_delta": true,
+    "include_delta_delta": true,
+    "include_spectral": true,
+    "include_prosodic": true
+  },
+  "authentication": {
+    "threshold_cosine": 0.75,
+    "threshold_gmm": -50.0,
+    "max_attempts": 3,
+    "min_enrollment_samples": 3,
+    "liveness_threshold": 0.8
+  },
+  "security": {
+    "enable_liveness_detection": true,
+    "enable_anti_spoofing": true,
+    "challenge_response": true,
+    "encryption_key": "voice_biometrics_2025"
+  }
+}
